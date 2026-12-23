@@ -108,7 +108,7 @@ flowchart LR
     subgraph dom["Домен (src/domain)"]
         parser["importParser<br/>розбір імпортів та експортів"]
         mid["moduleId<br/>розв'язання шляхів"]
-        graph["graph<br/>побудова графа"]
+        dep["graph<br/>побудова графа"]
         cycles["cycles<br/>алгоритм Тар'яна"]
         metrics["metrics<br/>fan-in, fan-out, PageRank"]
         rules["rules<br/>шари і дозволені залежності"]
@@ -121,15 +121,15 @@ flowchart LR
         p3[/RendererPort/]
     end
 
-    bg --> graph
+    bg --> dep
     bg --> cycles
     bg --> metrics
     bg --> rules
     ca --> rules
     rr --> budget
-    graph --> parser
-    graph --> mid
-    metrics --> graph
+    dep --> parser
+    dep --> mid
+    metrics --> dep
 
     bg --> p1
     rr --> p2

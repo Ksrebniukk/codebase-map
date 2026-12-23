@@ -33,13 +33,13 @@ npm run graph         # діаграма Mermaid
 ```mermaid
 flowchart LR
     src[Вихідний код] --> parse[Розбір імпортів]
-    parse --> graph[Граф залежностей]
-    graph --> m[Метрики<br/>fan-in, fan-out, PageRank]
-    graph --> c[Цикли<br/>алгоритм Тарʼяна]
-    graph --> r[Перевірка правил<br/>шари і дозволені звʼязки]
+    parse --> dep[Граф залежностей]
+    dep --> m[Метрики<br/>fan-in, fan-out, PageRank]
+    dep --> c[Цикли<br/>алгоритм Тарʼяна]
+    dep --> r[Перевірка правил<br/>шари і дозволені звʼязки]
     m --> b[Опис під бюджет токенів]
     r --> ci[Код виходу для CI]
-    graph --> d[Діаграма Mermaid]
+    dep --> d[Діаграма Mermaid]
 ```
 
 ### 1. Перевірка архітектури
