@@ -1,0 +1,16 @@
+{
+  "name": "codebase-map",
+  "version": "1.0.0",
+  "description": "Граф залежностей модулів, перевірка архітектурних правил і стиснений опис репозиторію під бюджет токенів",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "bin": { "codemap": "./bin/codemap.js" },
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "map": "node bin/codemap.js map src",
+    "check": "node bin/codemap.js check src",
+    "graph": "node bin/codemap.js graph src",
+    "demo": "node examples/demo.js"
+  },
+  "license": "MIT"
+}

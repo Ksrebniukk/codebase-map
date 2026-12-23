@@ -1,0 +1,18 @@
+{
+  "layers": [
+    { "name": "domain",   "match": "src/domain/**" },
+    { "name": "ports",    "match": "src/ports/**" },
+    { "name": "app",      "match": "src/app/**" },
+    { "name": "adapters", "match": "src/adapters/**" },
+    { "name": "config",   "match": "src/config/**" }
+  ],
+  "allow": {
+    "domain":   ["domain"],
+    "ports":    [],
+    "app":      ["app", "domain", "ports"],
+    "adapters": ["adapters", "domain", "ports"],
+    "config":   ["config", "app", "adapters", "domain", "ports"]
+  },
+  "forbidCycles": true,
+  "maxFanOut": 12
+}
